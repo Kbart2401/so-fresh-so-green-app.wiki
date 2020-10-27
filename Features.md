@@ -15,3 +15,6 @@
 
 # Likes
 * Users and Farmers can like posts
+
+# Search
+* Simple Search for Farmers
