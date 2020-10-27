@@ -3,7 +3,9 @@
 # User Authentication
 
 # Farm Feed
+
 *Timeline that lists farms posts in chronological order
+
 *Farmer post cards that can include produce that will be available at upcoming markets
 
 
