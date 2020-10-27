@@ -1,6 +1,7 @@
 # Welcome to the so-fresh-so-green-app wiki!
 
 # User Authentication
+* Be able to authenticate username and passwords for users and have their login persist page to page
 
 # Farm Feed
 
