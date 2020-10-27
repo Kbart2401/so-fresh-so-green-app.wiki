@@ -1,21 +1,17 @@
-# Welcome to the so-fresh-so-green-app wiki!
+# Welcome to the so-fresh-so-green-app wiki ❗
 
-# User Authentication
+# User Authentication ✅
 * Be able to authenticate username and passwords for users and have their login persist page to page
 
-# Farm Feed
+# Farm Feed 🐮
+* Timeline that lists farms posts in chronological order 
+* Farmer post cards that can include produce that will be available at upcoming markets 
 
-* Timeline that lists farms posts in chronological order
-
-* Farmer post cards that can include produce that will be available at upcoming markets
-
-
-# Comments
+# Comments 💬
 * Users and Farmers are able to comment on post cards in timeline
 
-
-# Likes
+# Likes 👍
 * Users and Farmers can like posts
 
-# Search
+# Search 🔎
 * Simple Search for Farmers
