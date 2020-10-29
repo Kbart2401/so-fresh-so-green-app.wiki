@@ -1,23 +1,41 @@
 # User Story 1: Login/Sign Up
-* As a user, I would like to be prompted to effortlessly sign in/ sign up.
-> * As a new user, I would like a clear way to create an account.
-> * As an existing user, I would like a clear way to login with my credentials.
+* As a general user, I would like to be prompted to effortlessly sign in & sign up.
+> display a clear section on page for login/registration buttons
 
+> save new users that sign up for future sessions
+* As a new user, I would like a clear way to create an account.
+> be prompted to sign up to use site features(non users are limited)
+* As an existing user, I would like a clear way to login with my credentials.
+> maybe have some plain text near sign up button like "already a member? sign in!"
 * As a new user, I would like to be provided with clear error messages that state which inputs are invalid.
+> display error for empty field inputs
 
+> display error if password requires special symbols [!@#$%^&*()_+]
+
+> display error if passwords don't match, or display green check if they do match
 * As a new farm, I would like to have a clear sign up form that lets me fill out appropriate fields.
-> * I would like to include a bio about my farm so customers can learn my back story.
-> * I would like to have my city included so customers know where to find me.
-> * I would like to have a drop down menu that lets me select produce that I plan on having available.
+> have a button for farmers (make it look more premium than login/signup buttons)
+> maybe add a message (ie. have a favicon with text bubble saying "hay farmer!") 
+* I would like to include a bio about my farm so customers can learn my back story.
+> display the given text once its posted
 
+* I would like to have my city included so customers know where to find me.
+> depending on how we do it we can either do it the same way as the bio or use a map api for location
+
+* I would like to have a drop down menu that lets me select produce that I plan on having available.
+> design dropdown menu to include produce table
+
+> display certain produce depending on availability
 * As an existing user, I would like to be given clear error messages when my username/password is invalid, so that I can correct my errors.
-
+> provide errors for missing/incorrect inputs (empty fields, verify password, special symbols, etc)
 * When I finish signing up or logging in, I would like to be redirected to the farm feed page.
+> use post method to redirect user to main page once they login
 
 
 # User Story 2: Farm Feed
 * As a customer, when I arrive at the Farm Feed^tm page, I would like to see the most recent posts so that I can know what is available.
 > * I would like the posts to include a list of available produce from farms.
+> * I would like to see a clean interface with
 
 
 * As a farmer, I would like to have a clear form page so that I can easily create posts.
