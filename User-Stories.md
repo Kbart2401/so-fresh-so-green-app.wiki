@@ -65,6 +65,8 @@
 > If the search result retrieves more than 10 results, have a button they can click on to see the next 10 results
 * If there are multiple posts that have an identical name, I would like to be shown the most recent ones at the top
 > If the search results in multiple rows from the Posts table, order them by createdAt or updatedAt date.
+* I would like to have a filter to either search by farms or search by produce
+> Either display all of the posts from a certain farm or display all of the posts from a certain produce
 
 # User Story 4: Comments
 * As a user, I would like the ability to comment on posts in the Farm Feed, so that I can let them know what I think.
