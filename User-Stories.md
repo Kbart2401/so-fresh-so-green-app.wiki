@@ -59,5 +59,12 @@
 # User Story 3: Search
 
 # User Story 4: Comments
+* As a user I would like to have the ability to comment on posts so that I can leave feedback. 
+* When submitting my comment, I would prefer that the whole document doesn’t have to refresh.
+* After I have submitted my comment, I would like the ability to edit or delete my comment. 
+ 
+* I would like there to be an easily accessible button to toggle on and off the comment input field. 
+
+* After commenting, I would like to see my comment at the top of the comment section to show that it is the most recent.
 
 # User Story 5: Likes
