@@ -57,6 +57,14 @@
 
 > one way we could implement that is add css classes to all the posts to have the buttons
 # User Story 3: Search
+* As a user, I would like a clear way to search for produce and search for farms
+> Have a search bar for the user to easily find
+> Have a button next to the search bar and once clicked, display relevant posts
+> Have a get method that will match the user's input with the most closely related posts
+* I would like to see no more than 10 results on a page
+> If the search result retrieves more than 10 results, have a button they can click on to see the next 10 results
+* If there are multiple posts that have an identical name, I would like to be shown the most recent ones at the top
+> If the search results in multiple rows from the Posts table, order them by createdAt or updatedAt date.
 
 # User Story 4: Comments
 * As a user, I would like the ability to comment on posts in the Farm Feed, so that I can let them know what I think.
