@@ -67,6 +67,8 @@
 > If the search results in multiple rows from the Posts table, order them by createdAt or updatedAt date.
 * I would like to have a filter to either search by farms or search by produce
 > Either display all of the posts from a certain farm or display all of the posts from a certain produce
+* I would like a clear message if there are no results found from my search criteria
+> If there are 0 results from the database, display a message to the user
 
 # User Story 4: Comments
 * As a user, I would like the ability to comment on posts in the Farm Feed, so that I can let them know what I think.
