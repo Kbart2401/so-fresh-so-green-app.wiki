@@ -59,7 +59,9 @@
 # User Story 3: Search
 * As a user, I would like a clear way to search for produce and search for farms
 > Have a search bar for the user to easily find
+
 > Have a button next to the search bar and once clicked, display relevant posts
+
 > Have a get method that will match the user's input with the most closely related posts
 * I would like to see no more than 10 results on a page
 > If the search result retrieves more than 10 results, have a button they can click on to see the next 10 results
