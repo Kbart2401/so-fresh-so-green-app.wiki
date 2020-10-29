@@ -76,7 +76,11 @@
 * As a user, I would like the ability to comment on posts in the Farm Feed, so that I can let them know what I think.
 > I would like this to be an easy process with a clear input field and submit button
 > When submitting my comment I would like it to be included at the top of the comment section.
+> If there are any errors while submitting my comment, I would like those to be displayed so I can know what the issue was.
 > I would like this process to not refresh my whole browser.
+* I would like the entire comments section to be collapsable so a single comment thread doesn't dominate the Farm Feed.
+> I would like there to be a "view more comments" button so I can see the rest of the comments that are not initially displayed.
+> I would like there to be a button that collapses the comments section back to it's original one or two displayed comments.
 * When seeing the post, I would like to be able to click a comment button that toggles the comment input field on and off.
 * After submitting my comment, I would like to have an option to edit or delete my comment.
 
