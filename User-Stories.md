@@ -55,7 +55,7 @@
 * As a farmer, I would like to be able to edit and delete my posts so that I can have accurate information displayed.
 > display edit/delete buttons for each post
 
-> one way we could implement that is add a css classes to all the posts to have the buttons
+> one way we could implement that is add css classes to all the posts to have the buttons
 # User Story 3: Search
 
 # User Story 4: Comments
