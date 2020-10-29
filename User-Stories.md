@@ -15,6 +15,7 @@
 > display error if passwords don't match, or display green check if they do match
 * As a new farm, I would like to have a clear sign up form that lets me fill out appropriate fields.
 > have a button for farmers (make it look more premium than login/signup buttons)
+
 > maybe add a message (ie. have a favicon with text bubble saying "hay farmer!") 
 * I would like to include a bio about my farm so customers can learn my back story.
 > display the given text once its posted
@@ -34,20 +35,27 @@
 
 # User Story 2: Farm Feed
 * As a customer, when I arrive at the Farm Feed^tm page, I would like to see the most recent posts so that I can know what is available.
-> * I would like the posts to include a list of available produce from farms.
-> * I would like to see a clean interface with
+> provide clean interface with organized columns/etc
 
+> chronologically order posts and have a cap (ex. maximum 10 posts)
+* I would like the posts to include a list of available produce from farms.
+> display table with rows of produce from farms table
 
+> hide row(s) with quantity of 0
 * As a farmer, I would like to have a clear form page so that I can easily create posts.
-> * It would be great to have an image to include on my posts so my customers can see what is available.
-> * I would like to display the produce that I have available.
-> * I would like to have a numeric value that shows how much produce I have available.
+> using get method, redirect user to a page with empty fields to input for posting
 
-
-
+> depending on how we want to do it we can make a simply form page or implement a text editor api(ex. tinyMCE)
+* It would be great to have an image to include on my posts so my customers can see what is available.
+> have a post method that can upload images using their href
+* I would like to display the produce that I have available.
+> display rows from produce table
+* I would like to have a numeric value that shows how much produce I have available.
+> set produce table's rows to all be numbers to keep track of stock
 * As a farmer, I would like to be able to edit and delete my posts so that I can have accurate information displayed.
+> display edit/delete buttons for each post
 
-
+> one way we could implement that is add a css classes to all the posts to have the buttons
 # User Story 3: Search
 
 # User Story 4: Comments
