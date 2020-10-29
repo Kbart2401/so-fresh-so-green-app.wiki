@@ -80,8 +80,9 @@
 > I would like this process to not refresh my whole browser.
 * I would like the entire comments section to be collapsable so a single comment thread doesn't dominate the Farm Feed.
 > I would like there to be a "view more comments" button so I can see the rest of the comments that are not initially displayed.
-> I would like there to be a button that collapses the comments section back to it's original one or two displayed comments.
+> I would like there to be a button that collapses the comments section back to its original one or two displayed comments.
 * When seeing the post, I would like to be able to click a comment button that toggles the comment input field on and off.
 * After submitting my comment, I would like to have an option to edit or delete my comment.
+> After editing or deleting my comment, I would like confirmation that it was a success or error messages that explain what happened.
 
 # User Story 5: Likes
